@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ingressos Cinema</title>
+</head>
+<body>
+    <main>
+        <h1>Venda de Ingeressos Cinema</h1>
+        <form action="processa.php" method="POST">
+            <label for="nome">Nome Cliente</label>
+            <br>
+            <input type="text" name="nome" id="nome">
+            <br>
+            <br>
+
+            <label for="quantidade">Quantidade de Ingressos</label>
+            <br>
+            <input type="number" name="quantidade" id="quantidade">
+            <br>
+            <br>
+
+            <label for="">Tipo de Ingresso</label>
+            <br>
+            <input type="radio" name="tipo" id="inteira" value="inteira">
+            <label for="inteira">Inteira</label>
+            <input type="radio" name="tipo" id="meia" value="meia">
+            <label for="meia">Meia-Entrada</label>
+            <input type="radio" name="tipo" id="promo" value="promo">
+            <label for="promo">Promocional</label>
+            <br>
+            <br>
+
+            <input type="hidden" name="preco" id="preco" value="30">
+
+            <button type="submit">Calcular</button>
+        </form>
+    </main>
+</body>
+</html>
